@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: #0f172a;
+  -webkit-font-smoothing: antialiased;
+}
+body { margin: 0; background: #f8fafc; }
+.font-display { font-family: 'Space Grotesk', 'Inter', sans-serif; }
+.mb-serif { font-family: 'Playfair Display', Georgia, serif; font-weight: 500; }
+.tabular-nums { font-variant-numeric: tabular-nums; }
+
+.mb-gold { color: #E8CE8A; }
+.mb-gold-bg { background: linear-gradient(135deg, #E8CE8A, #C9A961); }
+.mb-nav-active { background: rgba(201,169,97,.12); color: #E8CE8A; box-shadow: inset 3px 0 0 #C9A961; }
+.mb-tab-active { color: #0F172A; font-weight: 600; border-bottom: 2px solid #C9A961; }
+.mb-featured { background: linear-gradient(160deg, #16243C, #0B1424); border-color: rgba(201,169,97,.55); box-shadow: 0 20px 40px rgba(11,20,36,.25); }
+
+.mb-landing {
+  background-color: #0B1424;
+  background-image: radial-gradient(circle at 50% 0%, rgba(201,169,97,.10), transparent 55%), radial-gradient(rgba(255,255,255,.025) 1px, transparent 1px);
+  background-size: auto, 26px 26px;
+}
+
+::selection { background: rgba(201,169,97,.25); }
+::-webkit-scrollbar { width: 9px; height: 9px; }
+::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 10px; border: 2px solid transparent; background-clip: content-box; }
+::-webkit-scrollbar-thumb:hover { background: #94a3b8; background-clip: content-box; }
